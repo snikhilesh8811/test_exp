@@ -1,0 +1,15 @@
+/Users/boppanapavanprasad/Documents/FSAD/Skill-14/backend/src/main/java/com/example/authapp/AuthAppApplication.java
+/Users/boppanapavanprasad/Documents/FSAD/Skill-14/backend/src/main/java/com/example/authapp/config/CorsConfig.java
+/Users/boppanapavanprasad/Documents/FSAD/Skill-14/backend/src/main/java/com/example/authapp/controller/AuthController.java
+/Users/boppanapavanprasad/Documents/FSAD/Skill-14/backend/src/main/java/com/example/authapp/controller/UserController.java
+/Users/boppanapavanprasad/Documents/FSAD/Skill-14/backend/src/main/java/com/example/authapp/dto/AuthResponse.java
+/Users/boppanapavanprasad/Documents/FSAD/Skill-14/backend/src/main/java/com/example/authapp/dto/ErrorResponse.java
+/Users/boppanapavanprasad/Documents/FSAD/Skill-14/backend/src/main/java/com/example/authapp/dto/LoginRequest.java
+/Users/boppanapavanprasad/Documents/FSAD/Skill-14/backend/src/main/java/com/example/authapp/dto/RegisterRequest.java
+/Users/boppanapavanprasad/Documents/FSAD/Skill-14/backend/src/main/java/com/example/authapp/dto/UserProfileResponse.java
+/Users/boppanapavanprasad/Documents/FSAD/Skill-14/backend/src/main/java/com/example/authapp/entity/User.java
+/Users/boppanapavanprasad/Documents/FSAD/Skill-14/backend/src/main/java/com/example/authapp/exception/ApiException.java
+/Users/boppanapavanprasad/Documents/FSAD/Skill-14/backend/src/main/java/com/example/authapp/exception/GlobalExceptionHandler.java
+/Users/boppanapavanprasad/Documents/FSAD/Skill-14/backend/src/main/java/com/example/authapp/exception/ResourceNotFoundException.java
+/Users/boppanapavanprasad/Documents/FSAD/Skill-14/backend/src/main/java/com/example/authapp/repository/UserRepository.java
+/Users/boppanapavanprasad/Documents/FSAD/Skill-14/backend/src/main/java/com/example/authapp/service/UserService.java
